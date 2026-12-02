@@ -6,7 +6,7 @@ export interface SkillGroup {
 export const skillGroups: SkillGroup[] = [
   {
     label: "Programming Languages",
-    skills: ["Python", "JavaScript", "TypeScript", "Dart", "SQL", "HTML/CSS"],
+    skills: ["Python", "JavaScript", "Dart", "SQL", "HTML/CSS"],
   },
   {
     label: "AI & Machine Learning",
@@ -28,7 +28,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       "Gemini API",
       "OpenCV",
-      "docTR (OCR)",
+      
       "sentence-transformers",
       "Embedding-Based Retrieval",
     ],
@@ -40,33 +40,28 @@ export const skillGroups: SkillGroup[] = [
       "Kubernetes (Minikube)",
       "MLflow",
       "GitHub Actions (CI/CD)",
-      "Evidently AI",
       "Prometheus",
-      "Grafana",
-      "Nginx",
-      "PM2",
+      "Grafana"
     ],
   },
   {
     label: "Application Development & Cloud",
     skills: [
       "FastAPI",
-      "Flask",
-      "Node.js / Express",
+
+      "Node.js",
       "React",
       "Next.js",
-      "Tailwind CSS",
+
       "Flutter",
       "PostgreSQL",
       "MongoDB",
       "SQLite",
       "Vercel",
-      "DigitalOcean VPS",
-      "Oracle Cloud (OCI)",
+
       "Git",
       "GitHub",
-      "Streamlit",
-      "Microsoft Fabric",
+
     ],
   },
 ];
