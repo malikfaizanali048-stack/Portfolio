@@ -58,7 +58,7 @@ export const projects: Project[] = [
     ],
     status: "completed",
     featured: true,
-    githubUrl: "https://github.com/malikfaizanali048-stack/Smart-Institutional-Management-System",
+    githubUrl: "https://github.com/malikfaizanali048-stack/Plant-Planet",
    
   },
   {
