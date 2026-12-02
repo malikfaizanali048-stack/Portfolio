@@ -17,6 +17,8 @@ export const projects: Project[] = [
     ],
     status: "completed",
     featured: true,
+    githubUrl: "https://github.com/malikfaizanali048-stack/Multi-Signal-Email-Spam-Phishing-and-Detection-System",
+   
   },
   {
     slug: "network-intrusion-mlops",
@@ -37,6 +39,8 @@ export const projects: Project[] = [
     ],
     status: "completed",
     featured: true,
+    githubUrl: "https://github.com/malikfaizanali048-stack/Smart-Institutional-Management-System",
+   
   },
   {
     slug: "plantplanet",
@@ -54,6 +58,8 @@ export const projects: Project[] = [
     ],
     status: "completed",
     featured: true,
+    githubUrl: "https://github.com/malikfaizanali048-stack/Smart-Institutional-Management-System",
+   
   },
   {
     slug: "chesswala",
@@ -63,6 +69,8 @@ export const projects: Project[] = [
     stack: ["Python", "PyTorch", "Neural Networks", "Monte Carlo Tree Search", "MCTS"],
     status: "completed",
     featured: true,
+    githubUrl: "https://github.com/malikfaizanali048-stack/Smart-Institutional-Management-System",
+   
   },
   {
     slug: "smart-institutional-operations",
@@ -73,6 +81,6 @@ export const projects: Project[] = [
     status: "in-progress",
     featured: false,
     githubUrl: "https://github.com/malikfaizanali048-stack/Smart-Institutional-Management-System",
-    liveUrl: "https://malikfaizanali048-stack.github.io/Smart-Institutional-Management-System/",
+   
   },
 ];
