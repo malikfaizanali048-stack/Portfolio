@@ -37,7 +37,7 @@ export default function Hero() {
               View Projects
             </a>
             <a
-              href="/Malik-Faizan-Ali.pdf"
+              href="/Malik_Faizan_Ali.pdf"
               download
               className="rounded-[6px] border border-accent px-6 py-3 font-medium text-accent transition-[transform,background-color,color] duration-150 hover:-translate-y-0.5 hover:bg-accent hover:text-bg-primary"
             >
